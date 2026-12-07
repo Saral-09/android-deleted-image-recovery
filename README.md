@@ -133,7 +133,3 @@ The full report includes the investigation methodology, evidence extraction and 
 This investigation was conducted for educational purposes using a personally owned Android device and test data created specifically for the investigation.
 
 The analysis was performed on extracted copies of the data, with MD5 and SHA256 hashes used to help verify evidence integrity.
-
-## Author
-
-**Saral Bajimaya**
